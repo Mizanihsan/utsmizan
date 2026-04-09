@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M-CLASSS Event Organizer</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>M-CLASSS Event Organizer</h1>
+  <p>Membuat acara anda Berkelas dan Modern</p>
+</header>
+
+<nav>
+  <a href="#Home">Home</a>
+  <a href="#layanan">Layanan</a>
+  <a href="#rekap">Rekap Layanan</a>
+  <a href="#form">Daftar</a>
+</nav>
+
+<main>
+
+  <!-- SECTION LAYANAN -->
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+
+    <div class="card-container">
+
+  <div class="card">
+    <img src="download.jpg" alt="Wedding">
+    <h3>Wedding Organizer</h3>
+    <p>Acara pernikahan elegan & berkesan</p>
+  </div>
+
+  <div class="card">
+    <img src="images.jpg" alt="Seminar">
+    <h3>Seminar & Workshop</h3>
+    <p>Event sarana edukasi profesional </p>
+  </div>
+
+  <div class="card">
+    <img src="6027b76be94e8b834f4ee1689f7c0206.jpg" alt="Birthday">
+    <h3>Birthday Party</h3>
+    <p>Pesta ulang tahun seru & meriah</p>
+  </div>
+
+</div></section>
+<section id="#rekap">
+  <h2>Rekap Event M-CLASSS</h2>
+
+  <div class="video-row">
+
+    <!-- VIDEO 1 -->
+    <div class="video-card" onclick="playVideo('LDAXyA2tvIs')">
+      <img src="https://img.youtube.com/vi/LDAXyA2tvIs/hqdefault.jpg">
+      <div class="overlay">
+        <h3>Weeding</h3>
+      </div>
+    </div>
+
+    <!-- VIDEO 2 -->
+    <div class="video-card" onclick="playVideo('DK3hsi6NBjw')">
+      <img src="https://img.youtube.com/vi/DK3hsi6NBjw/hqdefault.jpg">
+      <div class="overlay">
+        <h3>Seminar</h3>
+      </div>
+    </div>
+
+    <!-- VIDEO 3 -->
+    <div class="video-card" onclick="playVideo('dKmPEhJ4wjY')">
+      <img src="https://img.youtube.com/vi/dKmPEhJ4wjY/hqdefault.jpg">
+      <div class="overlay">
+        <h3>Birthday Party</h3>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PLAYER -->
+  <div class="video-player" id="playerBox">
+    <iframe id="player" src="" allowfullscreen></iframe>
+  </div>
+</section>
+
+  <!-- FORM PENDAFTARAN -->
+  <section id="form">
+    <h2>Pendaftaran Peserta</h2>
+
+    <form id="formDaftar">
+
+      <label>Nama:</label>
+      <input type="text" id="nama" required>
+      <div class="error" id="errNama"></div>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+      <div class="error" id="errEmail"></div>
+
+      <label>Nomor HP:</label>
+      <input type="number" id="hp" required>
+      <div class="error" id="errHp"></div>
+
+      <label>Tanggal Acara:</label>
+      <input type="date" id="tanggal" required>
+      <div class="error" id="errTanggal"></div>
+
+      <label>Pilih Event:</label>
+      <select id="event" required>
+        <option value="">-- Pilih --</option>
+        <option>Wedding</option>
+        <option>Seminar</option>
+        <option>Birthday Party</option>
+      </select>
+      <div class="error" id="errEvent"></div>
+
+      <label>Gender:</label><br>
+      <input type="radio" name="gender" value="L"> Laki-laki
+      <input type="radio" name="gender" value="P"> Perempuan
+      <div class="error" id="errGender"></div>
+
+      <button type="submit">Daftar</button>
+    </form>
+  </section>
+
+  <!-- DATA DINAMIS -->
+  <section>
+    <h2>Daftar Event</h2>
+
+    <input type="text" id="newItem" placeholder="Tambah event">
+    <button onclick="tambahItem()">Tambah</button>
+
+    <ul id="listEvent"></ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 M-CLASSS Event Organizer</p>
+</footer>
+
+<!-- HUBUNGKAN JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
